@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 11</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            width: 100%;
+            height: 100vh;
+            background-color: rgb(238, 237, 237);
+        }
+        .container1{
+            width: 100%;
+            height: 50%;
+            justify-items: center;
+        }
+        .boxes{
+            display: flex;
+            color: white;
+            margin-top: 60px;
+        }
+        .color{
+            width: 70px;
+            height: 70px;
+            background-color: rgb(158, 4, 4);
+            text-align: center;
+            align-content: center;
+            border-radius: 10px;
+            margin-right: 40px;
+            animation-name: changeColor;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+        }
+        @keyframes changeColor {
+            from{
+                background-color: rgb(243, 162, 162);
+            }
+            to{
+                background-color: rgb(138, 226, 222);
+            }
+        }
+        .move{
+             width: 70px;
+            height: 70px;
+            background-color: rgb(92, 62, 161);
+            text-align: center;
+             align-content: center;
+            border-radius: 10px;
+            margin-right: 40px;
+            animation-name: positionChange;
+            animation-duration: 4s;
+            animation-iteration-count: infinite;
+        }
+        @keyframes positionChange {
+            from{
+                translate: 0px;
+            }
+            to{
+                translate: 30px;
+            }
+        }
+        .rotate{
+             width: 70px;
+            height: 70px;
+            background-color: rgb(64, 177, 211);
+            text-align: center;
+             align-content: center;
+            border-radius: 10px;
+            margin-right: 40px;
+            animation-name: rotate;
+            animation-duration: 8s;
+            animation-iteration-count: infinite;
+        }
+        @keyframes rotate {
+            from{
+                rotate: 0deg;
+            }
+            to{
+                rotate: 360deg;
+            }
+        }
+        .pulse{
+            width: 70px;
+            height: 70px;
+            background-color: rgb(202, 8, 89);
+            text-align: center;
+             align-content: center;
+            border-radius: 10px;
+            margin-right: 40px;
+            animation-name: pulse;
+            animation-duration: 8s;
+            animation-iteration-count: infinite;
+        }
+        @keyframes pulse {
+            from{
+                transform: scale(0);
+            }
+            to{
+                transform: scale(1);
+            }
+        }
+        .fade{
+            width: 70px;
+            height: 70px;
+            background-color: rgb(80, 78, 78);
+            text-align: center;
+             align-content: center;
+            border-radius: 10px;
+            margin-right: 40px;
+            animation-name: fade;
+            animation-duration: 8s;
+            animation-iteration-count: infinite;
+        }
+         @keyframes fade {
+            from{
+                opacity: 0;
+            }
+            to{
+                opacity: 10;
+            }
+        }
+        .circle{
+            width: 70px;
+            height: 70px;
+            background-color: rgb(238, 237, 237);
+            border: 8px solid white;
+            border-radius: 100px;
+            border-top: 9px solid blue;
+            margin-right: 40px;
+            animation-name: circle;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+        }
+        @keyframes circle {
+            from{
+                rotate: 0deg;
+            }
+            to{
+                rotate: 360deg;
+            }
+        }
+        .containers{
+            width: 100%;
+            height: 50%;
+            display: flex;
+            justify-content: center; 
+        }
+        .container2{
+            height: 80%;
+            width: 30%;
+            border: 2px dashed black;
+            margin-top: 30px;
+        }
+        .box1{
+            width: 50px;
+            height: 50px;
+            background-color: rgb(7, 70, 129);
+            border-radius: 10px;
+            animation-name: squarepath;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            position: absolute;
+        }
+        @keyframes squarepath {
+            0%{
+                left: 0px;
+                top: 0px;
+            }
+            25%{
+                left: 182px;
+                top: 0px;
+            }
+            50%{
+                left: 182px;
+                top: 145px;
+            }
+            75%{
+                left: 0px;
+                top: 145px;
+            }
+            100%{
+                left: 0px;
+                top: 0px;
+            }
+        }
+        .container3{
+            height: 80%;
+            width: 30%;
+            border: 2px dashed black;
+             margin-left: 40px;
+             display: flex;
+             justify-content: center;
+             align-items: center;
+             margin-top: 30px;
+        }
+        .box2{
+            width: 50px;
+            height: 50px;
+            background-color: green;
+            border-radius: 50px;
+            animation-name: googleanimation;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+        }
+        @keyframes googleanimation {
+            from{
+                transform: translateY(-10px);
+            }
+            to{
+                transform: translateY(0px);
+            }
+        }
+        .square{
+            position: absolute;
+            left: 165px;
+            font-size: 20px;
+        }
+        .google{
+            position: absolute;
+            right: 180px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="container1">
+            <h1>CSS Animation Examples</h1>
+        <div class="boxes">
+        <div class="color">Color</div>
+        <div class="move">Move</div>
+        <div class="rotate">Rotate</div>
+        <div class="pulse">Pulse</div>
+        <div class="fade">Fade</div>
+        <div class="circle"></div>
+        </div>
+        </div>
+        <p class="square">Square Path Animation</p>
+        <p class="google">Google Animation</p>
+        <div class="containers">
+            <div class="container2">
+                <div class="box1" style="position: relative;"></div>
+            </div>
+            <div class="container3">
+            <div class="box2" style="background-color: rgb(186, 171, 253); animation-delay: 0.1;"></div>
+            <div class="box2" style="background-color: rgb(250, 185, 176); animation-delay: 0.5s;"></div>
+            <div class="box2" style="background-color: rgb(230, 197, 240); animation-delay: 0.7s;"></div>
+            <div class="box2" style="background-color: rgb(255, 154, 154); animation-delay: 0.9s;"></div>
+        </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ajmer Safar — See · Feel · Belong</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Caveat:wght@500;600&display=swap');
+:root{--ink:#102d29;--cream:#f7f0e5;--gold:#e8ad43;--muted:#6e7069}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;color:var(--ink);background:var(--cream)}
+a{color:inherit;text-decoration:none}
+.hero{min-height:570px;color:white;position:relative;background:linear-gradient(90deg,rgba(10,28,27,.82),rgba(10,28,27,.35) 55%,rgba(10,28,27,.25)),url('imp.webp') center 48%/cover}
+header{height:82px;display:flex;align-items:center;justify-content:space-between;padding:0 5.2%;position:relative;z-index:2}
+.brand{display:flex;align-items:center;gap:12px;line-height:1}
+.brand-mark{font-size:36px;border:1px solid #ffffff99;border-radius:50%;width:54px;height:54px;display:grid;place-items:center}
+.brand strong{font:600 26px 'Playfair Display',serif;letter-spacing:3px;display:block}
+.brand small{font-size:9px;letter-spacing:5px;display:block;text-align:center;margin-top:7px}
+nav{display:flex;gap:27px;font-size:12px;align-items:center}
+nav a:hover{color:var(--gold)}
+.top-cta,.button{display:inline-block;border-radius:30px;padding:13px 23px;background:var(--gold);color:#192b25;font-size:12px;font-weight:700;border:0}
+.hero-content{padding:66px 5.4% 70px;max-width:720px}
+.eyebrow{letter-spacing:5px;font-size:12px;text-transform:uppercase}
+h1{font:500 clamp(52px,7vw,86px)/1.05 'Playfair Display',serif;margin:10px 0}
+.script{font:500 34px 'Caveat',cursive;color:#f8d9a0;margin-bottom:16px}
+.hero-content p{line-height:1.8;font-size:14px;color:#f4eee4;max-width:430px;margin-bottom:24px}
+.booking{position:absolute;z-index:3;right:5.3%;top:110px;width:300px;background:#f8f1e6;color:#1c302b;border-radius:13px;padding:22px;box-shadow:0 15px 40px #0003}
+.booking h2{font:600 22px 'Playfair Display',serif;margin-bottom:7px}
+.booking p{font-size:11px;line-height:1.5;margin-bottom:13px}
+.tabs{display:flex;gap:5px;margin-bottom:13px}
+.tabs span{background:#efe5d5;padding:10px 8px;border-radius:7px;font-size:10px;text-align:center;flex:1}
+.tabs span.active{background:#f4dba8;border-bottom:2px solid var(--ink)}
+.field{margin:10px 0;font-size:10px}
+.field label{display:block;margin-bottom:5px}
+.field input,.field select{width:100%;padding:10px;border:1px solid #ded3c3;background:#f8f3eb;border-radius:6px;font:10px 'DM Sans',sans-serif;color:#5d625d}
+.field-row{display:flex;gap:8px}
+.field-row .field{flex:1;min-width:0}
+.booking .button{display:block;text-align:center;width:100%;background:var(--ink);color:white;padding:12px;margin-top:9px}
+.section{padding:34px 5.4% 40px}
+.section-heading{text-align:center;margin-bottom:20px}
+.section-heading .eyebrow{font-size:10px;letter-spacing:4px;color:#68716a}
+h2{font:600 38px 'Playfair Display',serif}
+.icons-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:15px}
+.place{text-align:center;min-width:0}
+.place img{width:100%;height:145px;object-fit:cover;border-radius:70px 70px 7px 7px;display:block;box-shadow:0 5px 15px #3d30201a;transition:transform .25s}
+.place:hover img{transform:translateY(-5px)}
+.place h3{font:600 14px 'Playfair Display',serif;margin:10px 0 3px;color:#202c28}
+.place p{font-size:10px;color:var(--muted);line-height:1.4;min-height:28px}
+.arrow{display:inline-grid;place-items:center;border:1px solid #c7a66a;border-radius:50%;width:23px;height:23px;margin-top:6px;color:#8a672f;font-size:13px}
+.lower{display:grid;grid-template-columns:1fr 1fr 1.12fr;gap:0;background:#f3eadc}
+.panel{padding:25px 28px;min-width:0;}
+.panel h2{font-size:25px;margin:8px 0}
+.panel p{font-size:12px;line-height:1.7;color:#535e57}
+.panel .eyebrow{font-size:9px;letter-spacing:3px}
+.panel .button{margin-top:14px;padding:10px 18px;background:transparent;border:1px solid #9c9a86}
+.rides{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:14px 0}
+.ride{border:1px solid #e0d6c7;background:#faf5ed;border-radius:12px;overflow:hidden;text-align:center;padding-bottom:10px}
+.ride img{width:100%;height:65px;object-fit:cover;display:block}
+.ride strong{display:block;font-size:10px;margin-top:7px}
+.ride small{font-size:9px;color:var(--muted)}
+.packages{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.package{background:#fff9ef;border-radius:10px;overflow:hidden;box-shadow:0 4px 15px #0000000c}
+.package img{width:100%;height:80px;object-fit:cover;display:block}
+.package div{padding:8px}
+.package strong{font:600 11px 'Playfair Display',serif;display:block}
+.package small{font-size:9px;color:var(--muted)}
+footer{background:#102d29;color:#eee9df;padding:25px 5.4% 15px}
+.footer-top{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer .brand strong{font-size:19px}
+footer .brand-mark{width:42px;height:42px;font-size:25px}
+footer nav{gap:18px;font-size:11px}
+.footer-bottom{border-top:1px solid #ffffff30;margin-top:20px;padding-top:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:10px;color:#d3d5cc}
+@media(max-width:1000px){.booking{position:relative;top:auto;right:auto;margin:0 5.4% 30px;width:min(100% - 10.8%,440px)}.hero-content{padding-top:45px}.hero{background-position:center}.icons-grid{grid-template-columns:repeat(4,1fr)}.place img{height:170px}.lower{grid-template-columns:1fr 1fr}.panel:last-child{grid-column:1/-1}}
+@media(max-width:650px){header{height:auto;padding:18px 5%;align-items:flex-start}.brand strong{font-size:20px}.brand-mark{width:42px;height:42px;font-size:28px}nav{display:none}.top-cta{padding:10px 13px;font-size:10px}.hero-content{padding:48px 5% 35px}.hero-content h1{font-size:53px}.script{font-size:29px}.booking{margin:0 auto 28px}.section{padding:30px 5%}.icons-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.place img{height:190px}.lower{grid-template-columns:1fr}.panel:last-child{grid-column:auto}.panel{padding:25px 5%}.rides{grid-template-columns:repeat(4,minmax(0,1fr))}.ride img{height:55px}.packages{gap:7px}.package img{height:72px}.footer-top{align-items:flex-start}.footer-top nav{display:flex;flex-wrap:wrap}.footer-bottom{font-size:9px}}
+</style>
+</head>
+<body>
+<section class="hero" id="home">
+  <header>
+    <a class="brand" href="#home"><span class="brand-mark">⌂</span><span><strong>AJMER</strong><small>SAFAR</small></span></a>
+    <nav><a href="#home">Home</a><a href="#explore">Explore</a><a href="#landmarks">Landmarks</a><a href="#book">Book Now</a><a href="#vehicles">Vehicles</a><a href="#about">About</a></nav>
+    <a class="top-cta" href="#book">Plan Your Trip</a>
+  </header>
+  <div class="hero-content">
+    <div class="eyebrow">Welcome to</div>
+    <h1>Ajmer Safar</h1>
+    <div class="script">Famous Icons. Endless Stories.</div>
+    <p>A journey through heritage, spirituality, culture and timeless beauty — all in one city.</p>
+    <a class="button" href="#landmarks">Explore Ajmer &nbsp; →</a>
+  </div>
+  <aside class="booking" id="book">
+    <h2>Plan Your Journey</h2>
+    <hr>
+    <p>Book your stay, vehicle and explore Ajmer with ease.</p>
+    <div class="tabs"><span>Hotels</span><span class="active">Vehicles</span><span>Packages</span></div>
+    <div class="field"><label>Pickup Location</label><input placeholder="e.g. Ajmer Railway Station"></div>
+    <div class="field"><label>Drop Location</label><input placeholder="e.g. Ana Sagar / Taragarh Fort"></div>
+    <div class="field"><label>Select Vehicle</label><select><option>Choose type</option><option>Hatchback</option><option>Sedan</option><option>SUV</option><option>Tempo Traveller</option></select></div>
+    <div class="field-row"><div class="field"><label>Date</label><input type="date"></div><div class="field"><label>Time</label><input type="time"></div></div>
+    <a class="button" href="#vehicles">Book Now &nbsp; →</a>
+  </aside>
+</section>
+
+<section class="section" id="landmarks">
+  <div class="section-heading"><div class="eyebrow">Explore the icons of</div><h2>Ajmer</h2></div>
+  <div class="icons-grid">
+    <article class="place"><img src="sone ji ki nasiya.jpeg" alt="Ornate Indian palace architecture"><h3>Golden City</h3><p>Soniji Ki Nasiyan</p><a class="arrow" href="#about">→</a></article>
+    <article class="place"><img src="sarif.jpg" alt="Dargah and historic Indian architecture"><h3>Dargah Dome</h3><p>Ajmer Sharif</p><a class="arrow" href="#about">→</a></article>
+    <article class="place"><img src="anasagar.jpg" alt="Lake and mountain landscape"><h3>Floating Pavilion</h3><p>Ana Sagar Lake</p><a class="arrow" href="#about">→</a></article>
+    <article class="place"><img src="sikandar-ali-bMXzd263Z4w-unsplash.jpg" alt="Historic fort on a hill"><h3>Hilltop Guardian</h3><p>Taragarh Fort</p><a class="arrow" href="#about">→</a></article>
+    <article class="place"><img src="clock.webp" alt="Historic clock tower and city architecture"><h3>Time Gate</h3><p>Victoria Jubilee Clock Tower</p><a class="arrow" href="#about">→</a></article>
+    <article class="place"><img src="nareliiii.webp" alt="White marble temple-like architecture"><h3>Temple Architecture</h3><p>Nareli Jain Temple</p><a class="arrow" href="#about">→</a></article>
+    <article class="place"><img src="prithviraj smarak.jpeg" alt="Historic Indian monument"><h3>Prithviraj Smarak</h3><p>A Great Warrior Statue</p><a class="arrow" href="#about">→</a></article>
+  </div>
+</section>
+
+<section class="lower" id="explore">
+  <div class="panel" id="about">
+    <div class="eyebrow">Why Ajmer?</div><h2>More Than a Destination</h2>
+    <p>It’s a feeling. A blend of history, faith, art and warmth. Ajmer welcomes you with open arms and timeless charm.</p>
+    <a class="button" href="#landmarks">Know More &nbsp; →</a>
+  </div>
+  <div class="panel" id="vehicles" style="background-image: url(sikandar-ali-bMXzd263Z4w-unsplash.jpg);width: 350px;height: 200px;margin-top: 35px;border-radius: 20px;">
+    <div class="script">Famous Icons. <br> Endless Stories.</div>
+  </div>
+  <div class="panel">
+    <h2>Popular Travel Packages</h2><p>Curated experiences for every kind of traveller.</p>
+    <div class="packages">
+      <article class="package"><img src="mandir.jpeg" alt="Fort and hills"><div><strong>Heritage Trail</strong><small>2 Days | 1 Night</small></div></article>
+      <article class="package"><img src="pushkar.jpg" alt="Spiritual architecture"><div><strong>Spiritual Journey</strong><small>1 Day</small></div></article>
+      <article class="package"><img src="images (1).jpg" alt="Lake landscape"><div><strong>City & Lake Tour</strong><small>1 Day</small></div></article>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="footer-top">
+    <a class="brand" href="#home"><span class="brand-mark">⌂</span><span><strong>AJMER</strong><small>SAFAR</small></span></a>
+    <nav><a href="#home">Home</a><a href="#explore">Explore</a><a href="#landmarks">Landmarks</a><a href="#book">Book Now</a><a href="#vehicles">Vehicles</a><a href="#about">About</a></nav>
+    <a class="top-cta" href="#book">Plan Your Trip &nbsp; →</a>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Ajmer Safar. All rights reserved.</span><span>Privacy Policy &nbsp;&nbsp; Terms & Conditions &nbsp;&nbsp; Contact Us</span></div>
+</footer>
+</body>
+</html>

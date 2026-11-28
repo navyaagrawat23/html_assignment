@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 9</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            width: 100%;
+            height: 100vh;
+            background-color: rgb(104, 168, 170);
+            color: white;
+            justify-items: center;
+            align-content: center;
+        }
+        .margin{
+            width: 85%;
+            height: 80%;
+            background-color: rgb(165, 194, 247);
+        }
+        .padding{
+            width: 90%;
+            height: 80%;
+            background-color: rgb(120, 136, 93);
+            border: 45px solid rgb(153, 216, 216);
+            margin: 20px 60px 50px 35px;
+        }
+        .content{
+            width: 80%;
+            height: 70%;
+            background-color: rgb(96, 122, 96);
+            justify-items: center;
+            align-content: center;
+            margin: -8px 50px 0px 50px;
+        }
+        p{
+            font-size: 18px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            text-transform: capitalize;
+        }
+        .content-top{
+            position: absolute;
+            top: 15px;
+        }
+        .content-bottom{
+            position: absolute;
+            bottom: 15px;
+        }
+        .content-left{
+            position: absolute;
+            top: 240px;
+            left: 15px;
+        }
+        .content-right{
+            position: absolute;
+            top: 240px;
+            right: 10px;
+        }
+        .content-margin{
+            position: relative;
+            top: 20px;
+            left: 35px;
+        }
+        .content-border{
+            position: relative;
+            top: -20px;
+        }
+        .content-padding{
+            position: relative;
+            top: -8px;
+            left: 50px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p class="content-top">Top</p>
+        <p class="content-bottom">Bottom</p>
+        <p class="content-left">Left</p>
+        <p class="content-right">Right</p>
+        <div class="margin">
+            <p class="content-margin">Margin</p>
+                <div class="padding">
+                    <p class="content-border">Border</p>
+                    <p class="content-padding">Padding</p>
+                    <div class="content">
+                        <p class="content-content">Content</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+</body>
+</html>

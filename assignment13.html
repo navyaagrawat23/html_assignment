@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 13</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: cursive;
+        }
+        .container{
+            width: 100%;
+            height: 100vh;
+            /* background-color: black; */
+        }
+        .nav{
+            width: 100%;
+            height: 10%;
+            background-color: black;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+        }
+        .nav .options a{
+            padding: 8px;
+            text-decoration: none;
+            color: white;
+            font-size: 13px;
+        }
+        .body{
+            width: 100%;
+            height: 55%;
+            background-color: bisque;
+        }
+        .footer{
+            width: 100%;
+            height: 25%;
+            background-color: black;
+            color: white;
+            display: flex;
+        }
+        .credit{
+            width: 100%;
+            height: 10%;
+            background-color: black;
+            color: white;
+            justify-content: center;
+            text-align: center;
+            font-size: larger;
+            font-family: cursive;
+        }
+        .address,.contact,.open,.follow{
+            width: 25%;
+            height: 100%;
+            margin-top: 25px;
+            font-family: cursive;
+            font-size: 15px;
+            font-weight: bolder;
+            margin-left: 20px;
+        }
+        select{
+            background-color: black;
+            color: white;
+            border: 0px;
+            font-size: 13px;
+        } 
+        p{
+            margin-left: 25px;
+            font-size: 12px;
+            font-weight: normal;
+        }
+        .follow i{
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+            border: 1px solid gray;
+            align-content: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="nav">
+            <div class="logp" style="font-family: cursive; 
+            font-size: 20px; font-weight: bolder;">Delicious</div>
+            <div class="options">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Menu</a>
+                <a href="#">Specials</a>
+                <a href="#">Events</a>
+                <a href="#">Chefs</a>
+                <a href="#">Gallery</a>
+                <select name="Dropdown" id="">
+                    <option value="option1">Dropdown</option>
+                    <option value="option2">Momos</option>
+                    <option value="option3">Pani Puri</option>
+                    <option value="option4">Pizza</option>
+                    <option value="option5">Waffle</option>
+                    <option value="option6">All</option>
+                </select>
+            </div>
+        </div>
+        <div class="body"></div>
+        <div class="footer">
+            <div class="address">
+                <i class="fa-solid fa-location-dot" style="color: orange; margin-right: 5px;"></i>Address
+                <p style="margin-top: 10px;">A108 Adam Street</p>
+                <p>New York, NY 535022</p>
+            </div>
+            <div class="contact">
+                <i class="fa-solid fa-phone" style="color: orange; margin-right: 5px;"></i>Contact
+                <p style="margin-top: 10px;">Phone: +1 5589 58488 55</p>
+                <p>Email: info@example.com</p>
+            </div>
+            <div class="open">
+                <i class="fa-regular fa-clock" style="color: orange; margin-right: 5px;"></i>Opening Hours
+                <p style="margin-top: 10px;">Mon - Sat: 11AM - 23PM</p>
+                <p>Sunday: Closed</p>
+            </div>
+            <div class="follow">
+                Follow Us <br>
+                <i class="fa-brands fa-x" style="margin-top: 10px; color: gray;"></i>
+                <i class="fa-brands fa-facebook" style="color: gray;"></i>
+                <i class="fa-brands fa-instagram" style="color: gray;"></i>
+                <i class="fa-brands fa-linkedin" style="color: gray;"></i>
+            </div>
+        </div>
+        <div class="credit">
+                <p>@ Copyright Delicious All Rights Reserved</p>
+                <p>Designed By <i style="color: orange;">Navya</i></p>
+            </div>
+    </div>
+</body>
+</html>
